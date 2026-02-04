@@ -1,0 +1,62 @@
+.list {
+    max-width: 500px;
+    margin: 20px auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box; 
+}
+
+ul {
+    list-style-type: none; 
+    padding: 0;           
+    margin: 0;
+}
+
+li {
+    display: flex;         
+    align-items: center;   
+    padding: 10px;
+    border-bottom: 1px solid #a7a0a0;
+    transition: background 0.3s;
+}
+
+li:hover {
+    background-color: #f0ecec;
+    cursor: pointer;
+}
+li:hover span{
+    color: black;
+}
+li:hover img {
+    border: 2px solid #000000; 
+    transition: border 0.2s;    
+}
+
+li img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;    
+    margin-right: 15px;    
+    border: 2px solid #ddd;
+}
+
+li span {
+    font-size: 15px;
+    color: #eeebeb;
+    font-weight: 500;
+    
+}
+h1{
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
